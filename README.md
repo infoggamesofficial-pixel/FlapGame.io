@@ -17,8 +17,3 @@ Further instruction to download game is below:****
 1. Download the zip file and extract it there you will find .exe file named "FlapGame.io" simply click it and you are good to go.
 It is simple as that.
 You can only play this game in windows.
----
-
-## 🎨 Credits & Disclaimer
-* **Code, Audio & Development:** 101% made by **GGames** (First Unity Project).
-* **Concept & Visual Credits:** The core game idea, background art, and bird sprite are credited to the original *Flappy Bird* created by **Dong Nguyen (.GEARS)**. This is a non-commercial, fan-made educational project.
