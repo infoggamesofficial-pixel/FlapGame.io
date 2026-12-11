@@ -2,32 +2,21 @@
 
 **FlapGame.io** is a Windows desktop arcade endless flyer built from scratch in **Unity**. 
 
-This project is **101% coded, assembled, and sound-designed by me (GGames)** as my very first Unity game! Every C# script, physics calculation, pipe spawner, UI layout, and sound effect was created by me from the ground up to build an authentic, responsive arcade experience.
+This project is **100% coded, assembled, and sound-designed by me (GGames)** as my very first Unity game! It was built in unity.
+To flap and jump you have to Press `Spacebar` to keep the bird airborne.(This is also mention on game screen once you start playing.
+
+The main objective is to go clear without colliding with green pipes else your bird will crash and you will lose 
+Maintain highest score possible.
 
 ---
+Instructions to download:
+You can download either from my github or from my itch store:
+Itch.io:https://ggames-offical.itch.io/flapgameio
 
-## 🎮 Gameplay & Controls
-* **Flap / Jump:** Press `Spacebar` to keep the bird airborne.
-* **Objective:** Navigate through endless gaps between pipes without crashing into obstacles or hitting the ground.
-* **Challenge:** One hit ends the run—aim for the highest score possible!
-
----
-
-## 💻 How to Play (Windows)
-1. Go to the **Releases** section (or download the build archive).
-2. Extract **all** files into a single folder on your PC *(do not run the `.exe` directly inside the archive)*.
-3. Double-click **`flapGame.io.exe`** to start playing.
-
-* **Platform:** Windows (64-bit)
-* **Engine:** Unity (C#)
-
----
-
-## 🛠️ What I Built (101% Original Work)
-* **All C# Game Code:** Bird physics, flap velocity, procedural pipe spawning, collision detection, and score tracking written entirely by me.
-* **Original Sound Effects:** All in-game audio and sound effects created/added from my side.
-* **Full Unity Scene & Build:** Assembled from an empty project into a standalone Windows executable as my first game dev milestone.
-
+Further instruction to download game is below:****
+1. Download the zip file and extract it there you will find .exe file named "FlapGame.io" simply click it and you are good to go.
+It is simple as that.
+You can only play this game in windows.
 ---
 
 ## 🎨 Credits & Disclaimer
