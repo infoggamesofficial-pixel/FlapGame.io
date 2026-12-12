@@ -14,6 +14,13 @@ You can download either from my github or from my itch store:
 Itch.io:https://ggames-offical.itch.io/flapgameio
 
 Further instruction to download game is below:****
-1. Download the zip file and extract it there you will find .exe file named "FlapGame.io" simply click it and you are good to go.
-It is simple as that.
-You can only play this game in windows.
+1. Download the zip file
+2. Extract it.<img width="1104" height="619" alt="image" src="https://github.com/user-attachments/assets/05d940d6-52d5-4f9d-a33b-747462c6bd1e" />
+
+3. Find file named "FlapGame.io.exe" <img width="995" height="550" alt="image" src="https://github.com/user-attachments/assets/7aee2290-0575-490d-9cbf-a13edb388014" />
+
+4. Click that file the game will open instantly.
+
+You can only play this game in windows only.
+The coding language I use is C#(C Sharp).
+
